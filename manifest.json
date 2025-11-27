@@ -1,0 +1,83 @@
+{
+  "name": "Seva - Food Donation Platform",
+  "short_name": "Seva",
+  "description": "Connect donors, volunteers, and beneficiaries for food donations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E3A5F",
+  "theme_color": "#FF6B3D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot1.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Create Donation",
+      "short_name": "Donate",
+      "description": "Post a new food donation",
+      "url": "/?action=create",
+      "icons": [{ "src": "/icon-donate.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "View Nearby",
+      "short_name": "Nearby",
+      "description": "See nearby donations",
+      "url": "/?action=nearby",
+      "icons": [{ "src": "/icon-nearby.png", "sizes": "96x96" }]
+    }
+  ]
+}
